@@ -16,6 +16,7 @@ It has an old school 12 key multi-tap keypad, a 128x64 OLED and a scroll wheel, 
 >
 > Meshtastic support is not merged yet, see [firmware](#firmware).
 
+<img src="./pics/assembled_top.jpeg" width="350"><img src="./pics/assembled_bottom.jpeg" width="350">
 <img src="./pics/top.png" width="350"><img src="./pics/bottom.png" width="350">
 <img src="./pics/top_layer.png" width="350"><img src="./pics/bottom_layer.png" width="350">
 <img src="./pics/schema.png" width="700">
@@ -80,6 +81,13 @@ You can flash it in two ways:
 
 - **From the KeiMesh itself (no programmer):** fit jumper JP1, double tap reset on the promicro and copy `keimesh-keypad-flasher.uf2` onto the USB drive. Push the scroll wheel to flash, then copy the Meshtastic UF2 back on. Your Meshtastic settings, nodes and keys are kept.
 - **With a WCH-LinkE:** connect it to the 3 pin PROG header (VCC, PROG, GND) and run `wlink flash keimesh-keypad.bin`
+
+## Case
+
+> [!NOTE]
+> The case is still in progress, files will be added once it is done.
+
+<img src="./pics/case.jpeg" width="350">
 
 ## Files
 
