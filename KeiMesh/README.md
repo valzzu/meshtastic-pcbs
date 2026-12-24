@@ -96,3 +96,7 @@ You can flash it in two ways:
 [BOM](./BOM_KeiMesh_Elecrow_PCB1_2026-12-24.csv)
 
 [PnP](./PickAndPlace_KeiMesh.csv)
+
+## Assembly
+
+Follow the step by step [guided assembly](https://sqtactical.github.io/mesh-configurator/?board=keimesh) with a 3D view of the board and the BOM.
