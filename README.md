@@ -1,12 +1,6 @@
 # meshtastic-pcbs
 PCBs i've made for meshtastic
 
-you can also find this repo on my gitlab instance https://gitlab.valzzu.xyz/valzzu/meshtastic-pcbs
-
-it is mirrored daily at midnight UTC+3 (Europe/Helsinki)
-
-
-
 ## Sponsor
 <img width="200" height="69" alt="ԭͼ-RGB" src="https://github.com/user-attachments/assets/dd3ce697-134e-4aac-923c-d7976c18aa7d" />
 
@@ -35,4 +29,18 @@ The license terms are negotiable. You are free to my work for non-commercial pur
 [PiTastic](/PiTastic) - 1W raspberry pi hat
 
 [FrameTastic](/FrameTastic) - FrameWork laptop lora expansion module
+
+[KeiMesh](/KeiMesh) - Compact T9 lora phone
+
+[Nexio](/Nexio) - Linux node based on Luckfox Lyra with a touchscreen
+
+[Snacky](/Snacky) - Tiny nRF52 node at 14.4x22.8mm
+
+[Shadow Raven](/Shadow%20Raven) - nRFLR1110 node with GPS, BME680 and SD card (do not order, non functional)
+
+[Promicro Tester](/Promicro%20Tester) - Testing board for promicro nRF52840
+
+## Firmware
+
+Custom firmware for my boards that require them can be found at [meshflash.suomenmeshverkot.net](https://meshflash.suomenmeshverkot.net)
 
