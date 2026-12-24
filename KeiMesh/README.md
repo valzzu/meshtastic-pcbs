@@ -91,4 +91,8 @@ You can flash it in two ways:
 
 ## Files
 
-Gerber, BOM and PnP files will be added soon.
+[Gerber](./Gerber_KeiMesh.zip)
+
+[BOM](./BOM_KeiMesh_Elecrow_PCB1_2026-12-24.csv)
+
+[PnP](./PickAndPlace_KeiMesh.csv)
